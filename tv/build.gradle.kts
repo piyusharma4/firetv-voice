@@ -11,8 +11,8 @@ android {
         applicationId = "com.ftvvoice.tv"
         minSdk = 22          // Fire OS 5 (older sticks) and up
         targetSdk = 34
-        versionCode = 1
-        versionName = "0.1"
+        versionCode = 2
+        versionName = "0.3"
     }
 
     buildTypes {
